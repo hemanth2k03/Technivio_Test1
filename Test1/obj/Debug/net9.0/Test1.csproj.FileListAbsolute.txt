@@ -12,3 +12,4 @@
 /Users/hemanthsai/Technivio/Technivio_Test1/Test1/obj/Debug/net9.0/Test1.pdb
 /Users/hemanthsai/Technivio/Technivio_Test1/Test1/obj/Debug/net9.0/Test1.genruntimeconfig.cache
 /Users/hemanthsai/Technivio/Technivio_Test1/Test1/obj/Debug/net9.0/ref/Test1.dll
+/Users/hemanthsai/Technivio/Technivio_Test1/Test1/obj/Debug/net9.0/Test1.sourcelink.json
